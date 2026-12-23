@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<!-- © Rain Games · 무단 복제·재배포·AI 학습 및 모방 게임 제작을 위한 추출 금지. No unauthorized reproduction, scraping, redistribution, AI training or cloning. See NOTICE.txt. Third-party licenses apply separately. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self' blob:; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.peerjs.com wss://*.peerjs.com; frame-src 'none'">
+<title>아이리스 · 레인 게임즈</title>
+<link rel="icon" href="icon-192.png"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style id="entryStyle">
+*{box-sizing:border-box}html{color-scheme:dark;background:#0b111b}body{margin:0;font:15px/1.5 system-ui,"Malgun Gothic",sans-serif;color:#f7f5ec;word-break:keep-all;--accent:#9cebd7;--muted:#c7d1dd}
+#entry{position:relative;isolation:isolate;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto}
+#entry:before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(0deg,#070f1dee,#08111b30 50%,#08111ba1),linear-gradient(90deg,#070f1d99,transparent 75%),url('../iris.png') center/cover}
+header,main,footer{width:min(1080px,90%);margin:auto}header,footer{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:22px 0}header a{font:700 16px Georgia,serif;letter-spacing:.18em}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+#server{font-size:13px;color:#eee}#server:before{content:"";display:inline-block;border-radius:50%;width:8px;height:8px;background:#ffc56b;margin-right:8px}#server.on:before{background:#86eeae}
+main{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:24px 0}
+#world small{font:700 16px Georgia,serif;letter-spacing:.24em;color:var(--accent)}
+h1{font-size:clamp(46px,6vw,84px);letter-spacing:-.07em;line-height:1.16;margin:6px 0 16px;text-shadow:0 3px 25px #051224}
+#world p{font-size:17px;color:#fff;text-shadow:0 2px 5px #050d1e;margin:0}#world a{font-size:14px;display:inline-block;margin-top:22px;color:var(--accent);font-weight:bold}
+form{width:min(410px,100%);flex-shrink:0;background:#0b1423f2;border:1px solid #eff4ff40;border-radius:18px;box-shadow:0 14px 46px #0005;padding:28px 32px;backdrop-filter:blur(16px)}
+h2{margin:0 0 17px;letter-spacing:-.035em;font-size:25px}label{display:block;color:var(--muted);font-size:14px;font-weight:600;margin:12px 0 0}
+input,button{font:inherit;border-radius:8px}input{display:block;border:1px solid #8795ab69;background:#060f1cbf;width:100%;height:44px;color:#fff;padding:0 12px;margin-top:6px;font-weight:400;font-size:16px}input::placeholder{color:#8c9bae;font-size:14px}
+button{cursor:pointer;border:0;background:transparent;color:var(--muted);padding:5px 0;font-size:14px}button:hover{color:white;text-decoration:underline}button:disabled{opacity:.65;cursor:wait}
+button[type=submit]{display:block;background:var(--accent);color:#101822;width:100%;font-size:16px;font-weight:800;padding:13px 0;text-decoration:none}
+button[type=submit]:hover{filter:brightness(1.07)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#msg{font-size:13px;min-height:22px;color:#ffc3b4;margin:10px 0 7px;white-space:pre-wrap}#msg.info{color:var(--accent)}#actions{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}#toggle{color:var(--accent);font-weight:bold}#recovery{display:flex;gap:12px}#tip{margin:17px 0 0;border-top:1px solid #ffffff24;padding-top:15px;font-size:13px;color:var(--muted)}[hidden]{display:none!important}
+footer{font-size:13px;color:#ced4dd}footer a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:800px){main{flex-direction:column;justify-content:center;gap:20px;padding:12px 0}#world{text-align:center}#world small{font-size:12px}h1{font-size:37px;margin:3px 0 5px}#world p{font-size:14px}#world a{display:none}form{padding:22px}footer{flex-direction:column;gap:5px;text-align:center}header{padding:16px 0}header a{font-size:13px}#server{font-size:12px}}
+</style>
+</head>
+<body>
+<div id="entry">
+<header><a href="../" aria-label="레인 게임즈 홈">‹ &nbsp; RAIN GAMES</a><span id="server" role="status">연결 확인 중</span></header>
+<main>
+<div id="world"><small>RAINLESS ONLINE</small><h1>아이리스</h1><p>전사, 레인저, 마법사, 바드가 함께하는 모험</p></div>
+<form id="form" novalidate method="post">
+<h2 id="heading">로그인</h2>
+<label id="idField">아이디<input id="account" placeholder="영문·숫자 3~16자" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="16" required></label>
+<label id="nameField" hidden>캐릭터 이름<input id="character" autocomplete="off" maxlength="8"></label>
+<label id="codeField" hidden>복구 코드<input id="recoveryCode" autocomplete="off" placeholder="XXXX-XXXX-XXXX" maxlength="32"></label>
+<label id="pwField"><span id="pwLabel">비밀번호</span><input id="password" type="password" placeholder="4~64자" maxlength="64" autocomplete="current-password"></label>
+<label id="againField" hidden>비밀번호 확인<input id="again" type="password" autocomplete="new-password" maxlength="64"></label>
+<label id="refField" hidden>추천인 (선택)<input id="inviter" placeholder="없으면 비워 두세요" maxlength="16" autocomplete="off"></label>
+<div id="msg" role="alert"></div>
+<button type="submit" id="submit">로그인</button>
+<div id="actions"><button id="toggle" type="button">회원가입</button><div id="recovery"><button type="button" id="findid">아이디 찾기</button><button type="button" id="findpw">비밀번호 찾기</button></div></div>
+<p id="tip">이 게임에서만 쓸 비밀번호를 사용하세요. 다른 게임과 계정이 별도로 관리됩니다.</p>
+<noscript>게임을 시작하려면 자바스크립트를 켜 주세요.</noscript>
+</form>
+</main>
+<footer><span>© Rain Games · 무단 복제, 재배포 및 AI 학습용 수집 금지</span><a href="../NOTICE.txt" target="_blank" rel="noopener">이용 범위 안내 ↗</a></footer>
+</div>
+<script src="../peerjs.min.js"></script><script src="../world.js?v=b6c253734941d085"></script><script src="../link.js?v=b6c253734941d085" data-game="iris"></script>
+<script src="../entry.js?v=b6c253734941d085" data-world="iris" data-revision="b6c253734941d085"></script>
+</body>
+</html>

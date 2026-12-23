@@ -1,0 +1,29 @@
+{
+  "name": "레인리스 온라인",
+  "short_name": "레인리스",
+  "description": "웹에서 바로 하는 2D 픽셀 MMORPG",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#1b1030",
+  "theme_color": "#1b1030",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
